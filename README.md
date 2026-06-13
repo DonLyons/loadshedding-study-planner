@@ -134,7 +134,7 @@ Day-by-day breakdown of your loadshedding slots and the study sessions that fit 
   ```
   loadshedding-study-planner/
   ├── loadshedding_study_planner.py        # Main app
-  ├── .env              # API Key (File not committed)
+  ├── .env                                 # API Key (File not committed)
   ├── .gitignore
   └── README.md
   ```
